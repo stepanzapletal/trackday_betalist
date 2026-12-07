@@ -64,6 +64,14 @@
       "expires_at": "2026-10-25T20:46:44Z",
       "revoked": false,
       "revoke_message": ""
+    },
+    "144bfdc58c0573871bcd5f1bc41422873bace900b1934797d9520e8e3d15056a": {
+      "version": "v0.1.5-beta-20261207",
+      "platform": "linux",
+      "published_at": "2026-12-07T09:43:08Z",
+      "expires_at": "2026-12-08T09:43:08Z",
+      "revoked": false,
+      "revoke_message": ""
     }
   }
 }
