@@ -80,6 +80,14 @@
       "expires_at": "2026-12-09T10:19:55Z",
       "revoked": false,
       "revoke_message": ""
+    },
+    "cab04c1c21e9dce1fc1a5762b6df222d50fd1301699e49b2462b480c3c4daf58": {
+      "version": "v0.1.5-beta-20261208",
+      "platform": "windows",
+      "published_at": "2026-12-08T13:12:12Z",
+      "expires_at": "2026-12-10T13:12:12Z",
+      "revoked": false,
+      "revoke_message": ""
     }
   }
 }
